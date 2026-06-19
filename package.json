@@ -1,0 +1,13 @@
+{
+  "name": "blog-platform-with-comments",
+  "version": "1.0.0",
+  "description": "A premium full-stack blogging platform with comments",
+  "scripts": {
+    "backend": "node backend/server.js",
+    "frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
